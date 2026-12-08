@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Post</title>
+</head>
+<body>
+    <h2>Deleting The Post</h2>
+    <p> Deleting the post? <strong>"{{post.title}}"</strong></p>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <botton type ="submit">Yes, Delete this post</botton>
+        <a href="{% url 'user_posts' user_id=post.author.pk %}">Cancel</a>
+    </form>
+</body>
+</html>
